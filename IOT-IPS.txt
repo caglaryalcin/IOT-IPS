@@ -1,0 +1,416 @@
+----IP
+
+----------------------------------------------TAILSCALE
+192.200.0.0/24
+199.165.136.0/24
+5.161.218.233
+45.159.97.61
+45.159.97.144
+45.159.97.233
+45.159.98.145
+45.159.98.196
+45.159.98.253
+46.62.141.44
+49.12.193.137
+49.13.204.141
+65.109.143.62
+95.217.2.165
+102.67.165.36
+102.67.165.90
+102.67.165.185
+102.67.167.37
+102.67.167.188
+102.67.167.245
+103.6.84.152
+157.180.28.32
+162.248.221.199
+162.248.221.215
+162.248.221.248
+167.235.72.200
+172.105.166.103
+172.105.169.57
+172.105.179.230
+172.236.162.33
+172.236.162.40
+172.236.162.42
+172.237.28.183
+172.237.61.190
+172.237.61.194
+172.237.61.197
+172.237.66.30
+172.237.72.8
+172.237.72.43
+172.237.72.79
+172.238.6.34
+172.238.6.179
+172.238.6.180
+176.58.88.183
+176.58.90.104
+176.58.90.147
+176.58.90.207
+176.58.92.144
+176.58.92.254
+176.58.93.27
+176.58.93.147
+176.58.93.154
+176.58.93.248
+178.156.134.232
+178.156.152.91
+178.156.152.106
+185.34.3.75
+185.34.3.207
+185.34.3.232
+185.40.234.53
+185.40.234.77
+185.40.234.113
+185.40.234.176
+185.40.234.219
+185.178.202.33
+185.178.202.101
+192.73.240.121
+192.73.240.132
+192.73.240.161
+192.73.242.28
+192.73.242.187
+192.73.242.204
+192.73.243.135
+192.73.243.141
+192.73.243.229
+192.73.244.245
+192.73.248.83
+192.73.252.65
+192.73.252.134
+199.38.181.71
+199.38.181.93
+199.38.181.103
+199.38.181.104
+199.38.182.118
+205.147.105.30
+205.147.105.78
+208.111.34.178
+208.111.40.12
+208.111.40.216
+209.177.145.118
+209.177.145.120
+209.177.156.94
+209.177.156.197
+209.177.158.15
+209.177.158.246
+
+----------------------------------------------ROBOROCK
+3.65.190.176        Amazon AWS
+3.120.48.219        Amazon AWS
+18.158.180.139      Amazon AWS
+18.195.124.223      Amazon AWS
+18.198.15.76        Amazon AWS
+43.158.112.41       Tencent Cloud
+43.158.112.114      Tencent Cloud
+52.57.200.39        Amazon AWS
+52.59.2.56          Amazon AWS
+63.182.198.94       Amazon AWS
+63.186.101.12       Amazon AWS
+63.188.7.210        Amazon AWS
+
+----------------------------------------------PHILIPS HUE
+34.117.13.189       Google Cloud
+35.233.55.222       Google Cloud
+
+----------------------------------------------TP-LINK / TAPO
+3.248.162.225       Amazon AWS
+13.213.222.165      Amazon AWS
+13.215.74.234       Amazon AWS
+18.138.98.195       Amazon AWS
+18.138.139.165      Amazon AWS
+18.140.176.130      Amazon AWS
+18.141.72.25        Amazon AWS
+34.240.106.189      Amazon AWS
+34.242.46.223       Amazon AWS
+34.243.65.15        Amazon AWS
+47.130.254.219      Amazon AWS
+47.131.61.197       Amazon AWS
+52.17.188.185       Amazon AWS
+52.74.25.16         Amazon AWS
+52.208.238.50       Amazon AWS
+52.220.45.115       Amazon AWS
+52.220.230.91       Amazon AWS
+52.221.38.86        Amazon AWS
+54.76.78.93         Amazon AWS
+54.179.64.103       Amazon AWS
+54.179.252.145      Amazon AWS
+54.255.89.25        Amazon AWS
+63.34.156.169       Amazon AWS
+63.35.108.20        Amazon AWS
+
+----------------------------------------------ECOFLOW
+43.174.218.13       Tencent Cloud / Aceville
+43.175.227.57       Tencent Cloud / Aceville
+52.223.17.135       Amazon AWS (Global Accelerator)
+
+----------------------------------------------DYSON
+34.242.181.182      Amazon AWS
+52.209.59.72        Amazon AWS
+
+----------------------------------------------SONOFF
+3.0.27.31           Amazon AWS
+13.228.155.22       Amazon AWS
+18.136.178.106      Amazon AWS
+18.142.212.20       Amazon AWS
+52.220.5.109        Amazon AWS
+122.248.203.183     Amazon AWS
+
+----------------------------------------------TUYA
+3.66.126.37         Amazon AWS
+3.121.210.75        Amazon AWS
+3.122.134.146       Amazon AWS
+3.123.124.46        Amazon AWS
+18.185.31.196       Amazon AWS
+35.156.42.116       Amazon AWS
+52.28.144.124       Amazon AWS
+52.58.249.45        Amazon AWS
+
+----------------------------------------------GL.iNet
+32.195.106.249		Amazon AWS
+74.125.250.129      Google
+184.192.121.149     Servis doğrulanmadı
+184.198.127.205		Amazon AWS
+3.232.126.34        Amazon AWS
+13.223.148.252      Amazon AWS
+62.106.94.7         PENDC (NTP)
+85.199.214.98       Ecom (NTP)
+104.40.149.189      Microsoft Azure
+162.159.200.1       Cloudflare (NTP)
+184.195.71.119     Amazon AWS
+194.27.222.5        TÜBİTAK UME (NTP)
+
+----------------------------------------------LG
+172.217.20.78       Google
+192.178.24.14       Google
+74.125.29.190       Google
+142.250.75.142      Google
+142.250.178.110     Google
+142.250.203.206     Google
+142.251.13.91       Google
+142.251.13.93       Google
+142.251.13.136      Google
+142.251.13.190      Google
+142.251.27.91       Google
+142.251.27.93       Google
+142.251.27.94       Google
+142.251.27.101      Google
+142.251.27.136      Google
+142.251.27.190      Google
+142.251.47.14       Google
+142.251.140.99      Google
+142.251.140.110     Google
+142.251.140.238     Google
+142.251.141.238     Google
+142.251.142.99      Google
+142.251.150.120     Google
+142.251.151.120     Google
+142.251.152.120     Google
+142.251.153.120     Google
+142.251.154.120     Google
+142.251.155.120     Google
+142.251.156.120     Google
+142.251.157.120     Google
+142.251.208.110     Google
+142.251.209.46      Google
+142.251.215.14      Google
+172.217.16.131      Google
+172.217.16.142      Google
+172.217.18.174      Google
+172.217.22.227      Google
+172.217.23.67       Google
+172.217.23.78       Google
+172.217.23.131      Google
+172.217.23.142      Google
+172.217.23.174      Google
+172.217.25.238      Google
+172.217.30.174      Google
+172.217.171.78      Google
+192.178.24.3        Google
+192.178.24.35       Google
+192.178.24.163      Google
+192.178.25.227      Google
+192.178.25.238      Google
+192.178.142.93      Google
+192.178.194.91      Google
+192.178.194.93      Google
+192.178.194.136     Google
+192.178.194.190     Google
+192.178.203.91      Google
+192.178.203.93      Google
+192.178.203.190     Google
+192.178.204.91      Google
+192.178.204.93      Google
+192.178.204.136     Google
+192.178.204.190     Google
+192.178.230.93      Google
+216.58.207.46       Google
+3.36.238.120        Amazon AWS
+3.37.235.216        Amazon AWS
+3.39.206.0          Amazon AWS
+3.248.116.184       Amazon AWS
+13.209.94.10        Amazon AWS
+15.164.27.80        Amazon AWS
+15.164.155.197      Amazon AWS
+15.165.240.41       Amazon AWS
+18.202.102.251      Amazon AWS
+18.202.140.246      Amazon AWS
+18.203.12.64        Amazon AWS
+18.203.34.117       Amazon AWS
+34.240.99.171       Amazon AWS
+34.242.123.159      Amazon AWS
+34.243.188.40       Amazon AWS
+34.246.139.102      Amazon AWS
+34.248.71.223       Amazon AWS
+34.249.206.90       Amazon AWS
+34.249.213.170      Amazon AWS
+34.250.41.236       Amazon AWS
+34.251.185.66       Amazon AWS
+34.252.210.80       Amazon AWS
+34.255.237.176      Amazon AWS
+40.180.11.155       Amazon AWS
+43.200.138.10       Amazon AWS
+43.201.3.6          Amazon AWS
+43.201.234.118      Amazon AWS
+43.202.147.251      Amazon AWS
+52.17.137.111       Amazon AWS
+52.18.203.17        Amazon AWS
+52.18.253.252       Amazon AWS
+52.19.108.164       Amazon AWS
+52.48.61.94         Amazon AWS
+52.49.154.107       Amazon AWS
+52.51.228.27        Amazon AWS
+52.208.70.16        Amazon AWS
+52.208.197.243      Amazon AWS
+52.210.127.144      Amazon AWS
+52.210.149.100      Amazon AWS
+52.214.45.181       Amazon AWS
+52.214.156.255      Amazon AWS
+54.72.239.148       Amazon AWS
+54.76.78.109        Amazon AWS
+54.76.204.230       Amazon AWS
+54.77.76.181        Amazon AWS
+54.77.242.198       Amazon AWS
+54.78.133.28        Amazon AWS
+54.116.104.42       Amazon AWS
+54.116.155.194      Amazon AWS
+54.116.195.17       Amazon AWS
+54.154.162.78       Amazon AWS
+54.154.194.83       Amazon AWS
+54.180.172.34       Amazon AWS
+54.194.217.139      Amazon AWS
+54.217.25.92        Amazon AWS
+54.217.71.70        Amazon AWS
+54.217.193.106      Amazon AWS
+54.228.91.97        Amazon AWS
+54.229.33.137       Amazon AWS
+54.229.114.175      Amazon AWS
+54.246.166.201      Amazon AWS
+54.247.147.212      Amazon AWS
+63.32.39.219        Amazon AWS
+63.34.183.118       Amazon AWS
+63.34.195.97        Amazon AWS
+63.35.91.2          Amazon AWS
+79.125.101.181      Amazon AWS
+99.80.246.34        Amazon AWS
+108.128.110.1       Amazon AWS
+108.129.55.123      Amazon AWS
+108.131.185.214     Amazon AWS
+108.132.202.205     Amazon AWS
+108.133.181.164     Amazon AWS
+108.133.194.26      Amazon AWS
+176.34.162.217      Amazon AWS
+3.248.137.140       Amazon AWS
+15.164.73.161       Amazon AWS
+34.248.72.225       Amazon AWS
+34.248.175.1        Amazon AWS
+34.252.50.231       Amazon AWS
+43.200.24.188       Amazon AWS
+54.229.231.117      Amazon AWS
+63.35.142.151       Amazon AWS
+99.81.43.89         Amazon AWS
+
+----URL
+
+----------------------------------------------TAILSCALE
+login.tailscale.com             Kimlik doğrulama
+controlplane.tailscale.com      Koordinasyon
+console.tailscale.com           Yönetim paneli
+log.tailscale.com               Log gönderimi
+api.tailscale.com               API
+
+----------------------------------------------ROBOROCK
+api-eu.roborock.com             Avrupa API
+mqtt-eu.roborock.com            MQTT cihaz iletişimi
+mqtt-eu-5.roborock.com          Alternatif MQTT
+euiot.roborock.com              IoT servisi
+wood-eu.roborock.com            Bulut servisi
+files.roborock.com              Dosya servisi
+
+----------------------------------------------PHILIPS HUE
+discovery.meethue.com           Bridge keşfi
+ws.meethue.com                  WebSocket
+iot.meethue.com                 IoT servisi
+diag.meethue.com                Telemetri / tanılama
+diagnostics.meethue.com         Telemetri / tanılama
+data.meethue.com                Veri servisi
+firmware.meethue.com            Firmware
+otau.meethue.com                Güncelleme
+time.meethue.com                Zaman senkronizasyonu
+api.meethue.com                 Bulut API
+
+----------------------------------------------TP-LINK / TAPO
+*.tplinkcloud.com               Bulut servisleri
+*.tplinknbu.com                 Servis altyapısı
+*.tplink.com                    Genel servisler
+*.tplinkdns.com					Dynamic DNS service (only needed if you use TP-Link DDNS)
+*.tplinklogin.net				Router/AP first-boot captive-portal hostname (local redirect alias)
+---allowlist
+@@||security.iot.i.tplinknbu.com^$important
+@@||n-device-api.tplinkcloud.com^$important
+
+----------------------------------------------ECOFLOW
+api-e.ecoflow.com               Avrupa API
+api.ecoflow.com                 API servisi
+
+----------------------------------------------SONOFF / EWELINK
+as-apia.coolkit.cc              Asya API
+eu-apia.coolkit.cc              Avrupa API
+us-apia.coolkit.cc              Amerika API
+as-dispa.coolkit.cc             Asya bağlantı yönlendirme
+eu-dispa.coolkit.cc             Avrupa bağlantı yönlendirme
+us-dispa.coolkit.cc             Amerika bağlantı yönlendirme
+
+----------------------------------------------TUYA
+m1.tuyaeu.com                   MQTT
+m2.tuyaeu.com                   Bulut servisi
+a1.tuyaeu.com                   Bulut servisi
+apigw.tuyaeu.com                API geçidi
+openapi.tuyaeu.com              Geliştirici API
+mq.gw.tuyaeu.com                Mesajlaşma
+
+----------------------------------------------GL.iNet
+goodcloud.xyz                   GoodCloud uzaktan yönetim
+gslb-eu.goodcloud.xyz           Avrupa bulut sunucusu seçimi
+gslb-us.goodcloud.xyz           Amerika bulut sunucusu seçimi
+gslb-jp.goodcloud.xyz           Japonya bulut sunucusu seçimi
+fw.gl-inet.com                  Firmware güncelleme
+download.gl-inet.com            Paket ve yazılım indirme
+*.glddns.com                    GL.iNet DDNS
+dl.gl-inet.com                  Firmware indirme
+
+----------------------------------------------LG
+*.lgtvcommon.com                Telemetri / reklam / öneriler
+*.lgsmartad.com                 Reklam
+*.lgtviot.com                   IoT servisleri
+*.wiselg.com                    webOS servisleri
+*.lgeapi.com                    LG API
+*.lgappstv.com                  Uygulama platformu
+*.lgtvsdp.com					Service Delivery Platform
+*.smartclip.com					Ad exchange / video ad SDK used in LG's app platform
+*.smartclip.net					Ad exchange / video ad SDK used in LG's app platform
+*.yumenetworks.com				Ad exchange / video ad SDK used in LG's app platform
+*.alphonso.tv					Third-party ACR fingerprinting vendor used by LG
+*.aic-ngfts.lge.com				LG ad-serving beacon on the remote/voice-control path
