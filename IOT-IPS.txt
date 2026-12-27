@@ -1,399 +1,399 @@
 ----IP
 
 ----------------------------------------------TAILSCALE
-192.200.0.0/24
-199.165.136.0/24
-5.161.218.233
-45.159.97.61
-45.159.97.144
-45.159.97.233
-45.159.98.145
-45.159.98.196
-45.159.98.253
-46.62.141.44
-49.12.193.137
-49.13.204.141
-65.109.143.62
-95.217.2.165
-102.67.165.36
-102.67.165.90
-102.67.165.185
-102.67.167.37
-102.67.167.188
-102.67.167.245
-103.6.84.152
-157.180.28.32
-162.248.221.199
-162.248.221.215
-162.248.221.248
-167.235.72.200
-172.105.166.103
-172.105.169.57
-172.105.179.230
-172.236.162.33
-172.236.162.40
-172.236.162.42
-172.237.28.183
-172.237.61.190
-172.237.61.194
-172.237.61.197
-172.237.66.30
-172.237.72.8
-172.237.72.43
-172.237.72.79
-172.238.6.34
-172.238.6.179
-172.238.6.180
-176.58.88.183
-176.58.90.104
-176.58.90.147
-176.58.90.207
-176.58.92.144
-176.58.92.254
-176.58.93.27
-176.58.93.147
-176.58.93.154
-176.58.93.248
-178.156.134.232
-178.156.152.91
-178.156.152.106
-185.34.3.75
-185.34.3.207
-185.34.3.232
-185.40.234.53
-185.40.234.77
-185.40.234.113
-185.40.234.176
-185.40.234.219
-185.178.202.33
-185.178.202.101
-192.73.240.121
-192.73.240.132
-192.73.240.161
-192.73.242.28
-192.73.242.187
-192.73.242.204
-192.73.243.135
-192.73.243.141
-192.73.243.229
-192.73.244.245
-192.73.248.83
-192.73.252.65
-192.73.252.134
-199.38.181.71
-199.38.181.93
-199.38.181.103
-199.38.181.104
-199.38.182.118
-205.147.105.30
-205.147.105.78
-208.111.34.178
-208.111.40.12
-208.111.40.216
-209.177.145.118
-209.177.145.120
-209.177.156.94
-209.177.156.197
-209.177.158.15
-209.177.158.246
+192.200.0.0/24      
+199.165.136.0/24    
+5.161.218.233       
+45.159.97.61        
+45.159.97.144       
+45.159.97.233       
+45.159.98.145       
+45.159.98.196       
+45.159.98.253       
+46.62.141.44        
+49.12.193.137       
+49.13.204.141       
+65.109.143.62       
+95.217.2.165        
+102.67.165.36       
+102.67.165.90       
+102.67.165.185      
+102.67.167.37       
+102.67.167.188      
+102.67.167.245      
+103.6.84.152        
+157.180.28.32       
+162.248.221.199     
+162.248.221.215     
+162.248.221.248     
+167.235.72.200      
+172.105.166.103     
+172.105.169.57      
+172.105.179.230     
+172.236.162.33      
+172.236.162.40      
+172.236.162.42      
+172.237.28.183      
+172.237.61.190      
+172.237.61.194      
+172.237.61.197      
+172.237.66.30       
+172.237.72.8        
+172.237.72.43       
+172.237.72.79       
+172.238.6.34        
+172.238.6.179       
+172.238.6.180       
+176.58.88.183       
+176.58.90.104       
+176.58.90.147       
+176.58.90.207       
+176.58.92.144       
+176.58.92.254       
+176.58.93.27        
+176.58.93.147       
+176.58.93.154       
+176.58.93.248       
+178.156.134.232     
+178.156.152.91      
+178.156.152.106     
+185.34.3.75         
+185.34.3.207        
+185.34.3.232        
+185.40.234.53       
+185.40.234.77       
+185.40.234.113      
+185.40.234.176      
+185.40.234.219      
+185.178.202.33      
+185.178.202.101     
+192.73.240.121      
+192.73.240.132      
+192.73.240.161      
+192.73.242.28       
+192.73.242.187      
+192.73.242.204      
+192.73.243.135      
+192.73.243.141      
+192.73.243.229      
+192.73.244.245      
+192.73.248.83       
+192.73.252.65       
+192.73.252.134      
+199.38.181.71       
+199.38.181.93       
+199.38.181.103      
+199.38.181.104      
+199.38.182.118      
+205.147.105.30      
+205.147.105.78      
+208.111.34.178      
+208.111.40.12       
+208.111.40.216      
+209.177.145.118     
+209.177.145.120     
+209.177.156.94      
+209.177.156.197     
+209.177.158.15      
+209.177.158.246     
 
 ----------------------------------------------ROBOROCK
-3.65.190.176        Amazon AWS
-3.120.48.219        Amazon AWS
-18.158.180.139      Amazon AWS
-18.195.124.223      Amazon AWS
-18.198.15.76        Amazon AWS
-43.158.112.41       Tencent Cloud
-43.158.112.114      Tencent Cloud
-52.57.200.39        Amazon AWS
-52.59.2.56          Amazon AWS
-63.182.198.94       Amazon AWS
-63.186.101.12       Amazon AWS
-63.188.7.210        Amazon AWS
-35.158.184.40
-18.158.118.254
-3.121.145.230
-3.75.23.235
-3.69.125.30
-52.59.133.254
-3.64.29.103
-18.184.128.61
-3.121.69.91
-3.64.39.95
-52.59.0.122
-35.157.81.35
-52.28.187.142
+3.65.190.176        Amazon AWS (AS16509, EC2, Frankfurt / hizmet belirsiz)
+3.120.48.219        Amazon AWS (AS16509, EC2, Frankfurt / hizmet belirsiz)
+18.158.180.139      Amazon AWS (AS16509, EC2, Frankfurt / hizmet belirsiz)
+18.195.124.223      Amazon AWS (AS16509, EC2, Frankfurt / hizmet belirsiz)
+18.198.15.76        Amazon AWS (AS16509, EC2, Frankfurt / hizmet belirsiz)
+43.158.112.41       Tencent Cloud (AS132203, de1.net de eşleşiyor / Roborock bağlantısı belirsiz)
+43.158.112.114      Tencent Cloud (AS132203, de1.net de eşleşiyor / Roborock bağlantısı belirsiz)
+52.57.200.39        Amazon AWS (AS16509, EC2, Frankfurt / hizmet belirsiz)
+52.59.2.56          Amazon AWS (AS16509, EC2, Frankfurt / hizmet belirsiz)
+63.182.198.94       Amazon AWS (AS16509, EC2, Frankfurt / hizmet belirsiz)
+63.186.101.12       Amazon AWS (AS16509, EC2, Frankfurt / hizmet belirsiz)
+63.188.7.210        Amazon AWS (AS16509, EC2, Frankfurt / hizmet belirsiz)
+35.158.184.40       Amazon AWS (AS16509, EC2, Frankfurt / hizmet belirsiz)
+18.158.118.254      Amazon AWS (AS16509, EC2, Frankfurt / hizmet belirsiz)
+3.121.145.230       Amazon AWS (AS16509, EC2, Frankfurt / hizmet belirsiz)
+3.75.23.235         Amazon AWS (AS16509, EC2, Frankfurt / hizmet belirsiz)
+3.69.125.30         Amazon AWS (AS16509, EC2, Frankfurt / hizmet belirsiz)
+52.59.133.254       Amazon AWS (AS16509, EC2, Frankfurt / hizmet belirsiz)
+3.64.29.103         Amazon AWS (AS16509, EC2, Frankfurt / hizmet belirsiz)
+18.184.128.61       Amazon AWS (AS16509, mqtt-eu-2.roborock.com / bulut işlevi)
+3.121.69.91         Amazon AWS (AS16509, mqtt-eu-2.roborock.com / bulut işlevi)
+3.64.39.95          Amazon AWS (AS16509, mqtt-eu-2.roborock.com / bulut işlevi)
+52.59.0.122         Amazon AWS (AS16509, EC2, Frankfurt / hizmet belirsiz)
+35.157.81.35        Amazon AWS (AS16509, EC2, Frankfurt / hizmet belirsiz)
+52.28.187.142       Amazon AWS (AS16509, EC2, Frankfurt / hizmet belirsiz)
 
 ----------------------------------------------PHILIPS HUE
-34.117.13.189       Google Cloud
-35.233.55.222       Google Cloud
+34.117.13.189       Google Cloud (AS396982, ws.meethue.com / bulut işlevi)
+35.233.55.222       Google Cloud (AS396982, mqtt-eu-03.iot.meethue.com / bulut işlevi)
 
 ----------------------------------------------TP-LINK / TAPO
-3.248.162.225       Amazon AWS
-13.213.222.165      Amazon AWS
-13.215.74.234       Amazon AWS
-18.138.98.195       Amazon AWS
-18.138.139.165      Amazon AWS
-18.140.176.130      Amazon AWS
-18.141.72.25        Amazon AWS
-34.240.106.189      Amazon AWS
-34.242.46.223       Amazon AWS
-34.243.65.15        Amazon AWS
-47.130.254.219      Amazon AWS
-47.131.61.197       Amazon AWS
-52.17.188.185       Amazon AWS
-52.74.25.16         Amazon AWS
-52.208.238.50       Amazon AWS
-52.220.45.115       Amazon AWS
-52.220.230.91       Amazon AWS
-52.221.38.86        Amazon AWS
-54.76.78.93         Amazon AWS
-54.179.64.103       Amazon AWS
-54.179.252.145      Amazon AWS
-54.255.89.25        Amazon AWS
-63.34.156.169       Amazon AWS
-63.35.108.20        Amazon AWS
+3.248.162.225       Amazon AWS (AS16509, EC2, İrlanda / hizmet belirsiz)
+13.213.222.165      Amazon AWS (AS16509, EC2, Singapur / hizmet belirsiz)
+13.215.74.234       Amazon AWS (AS16509, EC2, Singapur / hizmet belirsiz)
+18.138.98.195       Amazon AWS (AS16509, EC2, Singapur / hizmet belirsiz)
+18.138.139.165      Amazon AWS (AS16509, EC2, Singapur / hizmet belirsiz)
+18.140.176.130      Amazon AWS (AS16509, EC2, Singapur / hizmet belirsiz)
+18.141.72.25        Amazon AWS (AS16509, EC2, Singapur / hizmet belirsiz)
+34.240.106.189      Amazon AWS (AS16509, EC2, İrlanda / hizmet belirsiz)
+34.242.46.223       Amazon AWS (AS16509, EC2, İrlanda / hizmet belirsiz)
+34.243.65.15        Amazon AWS (AS16509, EC2, İrlanda / hizmet belirsiz)
+47.130.254.219      Amazon AWS (AS16509, EC2, Singapur / hizmet belirsiz)
+47.131.61.197       Amazon AWS (AS16509, EC2, Singapur / hizmet belirsiz)
+52.17.188.185       Amazon AWS (AS16509, EC2, İrlanda / hizmet belirsiz)
+52.74.25.16         Amazon AWS (AS16509, EC2, Singapur / hizmet belirsiz)
+52.208.238.50       Amazon AWS (AS16509, EC2, İrlanda / hizmet belirsiz)
+52.220.45.115       Amazon AWS (AS16509, EC2, Singapur / hizmet belirsiz)
+52.220.230.91       Amazon AWS (AS16509, EC2, Singapur / hizmet belirsiz)
+52.221.38.86        Amazon AWS (AS16509, EC2, Singapur / hizmet belirsiz)
+54.76.78.93         Amazon AWS (AS16509, EC2, İrlanda / hizmet belirsiz)
+54.179.64.103       Amazon AWS (AS16509, EC2, Singapur / hizmet belirsiz)
+54.179.252.145      Amazon AWS (AS16509, EC2, Singapur / hizmet belirsiz)
+54.255.89.25        Amazon AWS (AS16509, EC2, Singapur / hizmet belirsiz)
+63.34.156.169       Amazon AWS (AS16509, EC2, İrlanda / hizmet belirsiz)
+63.35.108.20        Amazon AWS (AS16509, EC2, İrlanda / hizmet belirsiz)
 
 ----------------------------------------------ECOFLOW
-43.174.218.13       Tencent Cloud / Aceville
-43.175.227.57       Tencent Cloud / Aceville
-52.223.17.135       Amazon AWS (Global Accelerator)
-5.2.80.90
-162.159.200.1
+43.174.218.13       ACE / Aceville (AS139341, mqtt-e.ecoflow.com / bulut işlevi)
+43.175.227.57       ACE / Aceville (AS139341, eski EcoFlow MQTT adayı / güncel kullanım belirsiz)
+52.223.17.135       Amazon AWS (AS16509, api-e.ecoflow.com, api.ecoflow.com / Global Accelerator, bulut işlevi)
+5.2.80.90           Alastyr (AS3188, NTP / alternatif saat kaynağı)
+162.159.200.1       Cloudflare (AS13335, NTP / alternatif saat kaynağı)
 
 ----------------------------------------------DYSON
-34.242.181.182      Amazon AWS
-52.209.59.72        Amazon AWS
-3.5.75.12
-52.92.20.228
-52.92.33.196
-52.92.36.188
+34.242.181.182      Amazon AWS (AS16509, EC2, İrlanda / hizmet belirsiz)
+52.209.59.72        Amazon AWS (AS16509, EC2, İrlanda / hizmet belirsiz)
+3.5.75.12           Amazon AWS (AS16509, S3, İrlanda / Dyson bağlantısı belirsiz)
+52.92.20.228        Amazon AWS (AS16509, S3, İrlanda / Dyson bağlantısı belirsiz)
+52.92.33.196        Amazon AWS (AS16509, S3, İrlanda / Dyson bağlantısı belirsiz)
+52.92.36.188        Amazon AWS (AS16509, S3, İrlanda / Dyson bağlantısı belirsiz)
 
 ----------------------------------------------SONOFF
-3.0.27.31           Amazon AWS
-13.228.155.22       Amazon AWS
-18.136.178.106      Amazon AWS
-18.142.212.20       Amazon AWS
-52.220.5.109        Amazon AWS
-122.248.203.183     Amazon AWS
+3.0.27.31           Amazon AWS (AS16509, as-pconnect4.coolkit.cc / bulut işlevi)
+13.228.155.22       Amazon AWS (AS16509, as-pconnect1.coolkit.cc / bulut işlevi)
+18.136.178.106      Amazon AWS (AS16509, as-pconnect2.coolkit.cc / bulut işlevi)
+18.142.212.20       Amazon AWS (AS16509, as-pconnect5.coolkit.cc / bulut işlevi)
+52.220.5.109        Amazon AWS (AS16509, as-pconnect3.coolkit.cc / bulut işlevi)
+122.248.203.183     Amazon AWS (AS16509, as-pconnect6.coolkit.cc / bulut işlevi)
 
 ----------------------------------------------TUYA
-3.66.126.37         Amazon AWS
-3.121.210.75        Amazon AWS
-3.122.134.146       Amazon AWS
-3.123.124.46        Amazon AWS
-18.185.31.196       Amazon AWS
-35.156.42.116       Amazon AWS
-52.28.144.124       Amazon AWS
-52.58.249.45        Amazon AWS
+3.66.126.37         Amazon AWS (AS16509, EC2, Frankfurt / hizmet belirsiz)
+3.121.210.75        Amazon AWS (AS16509, m2.tuyaeu.com / bulut işlevi)
+3.122.134.146       Amazon AWS (AS16509, EC2, Frankfurt / hizmet belirsiz)
+3.123.124.46        Amazon AWS (AS16509, EC2, Frankfurt / hizmet belirsiz)
+18.185.31.196       Amazon AWS (AS16509, EC2, Frankfurt / hizmet belirsiz)
+35.156.42.116       Amazon AWS (AS16509, EC2, Frankfurt / hizmet belirsiz)
+52.28.144.124       Amazon AWS (AS16509, EC2, Frankfurt / hizmet belirsiz)
+52.58.249.45        Amazon AWS (AS16509, EC2, Frankfurt / hizmet belirsiz)
 
 ----------------------------------------------GL.iNet
-32.195.106.249		Amazon AWS
-74.125.250.129      Google
-184.192.121.149     Servis doğrulanmadı
-184.198.127.205		Amazon AWS
-3.232.126.34        Amazon AWS
-13.223.148.252      Amazon AWS
-62.106.94.7         PENDC (NTP)
-85.199.214.98       Ecom (NTP)
-104.40.149.189      Microsoft Azure
-162.159.200.1       Cloudflare (NTP)
-184.195.71.119     Amazon AWS
-194.27.222.5        TÜBİTAK UME (NTP)
-194.27.156.207
-167.235.72.200
-176.58.93.154
-176.58.93.27
-176.58.90.104
-192.73.243.229
-192.200.0.105
-192.200.0.109
-176.58.88.183
-185.40.234.113
-45.159.97.61
-172.236.162.40
-45.159.98.145
-217.160.165.240
-212.227.81.55
-185.255.95.207
-20.101.57.9
-192.36.143.130
-34.194.130.32
-104.26.8.248
-1.1.1.1
-45.74.159.19
-100.50.58.54
-161.9.147.35
-176.235.250.150
-162.159.200.123
-108.157.52.22
+32.195.106.249		Amazon AWS (AS14618, EC2, Kuzey Virginia / hizmet belirsiz)
+74.125.250.129      Google (AS15169, stun.l.google.com / olası NAT keşfi)
+184.192.121.149     Amazon AWS (AS14618, EC2, Kuzey Virginia / hizmet belirsiz)
+184.198.127.205		Amazon AWS (AS14618, EC2, Kuzey Virginia / hizmet belirsiz)
+3.232.126.34        Amazon AWS (AS14618, EC2, Kuzey Virginia / hizmet belirsiz)
+13.223.148.252      Amazon AWS (AS14618, EC2, Kuzey Virginia / hizmet belirsiz)
+62.106.94.7         PENDC (AS48678, NTP / alternatif saat kaynağı)
+85.199.214.98       Ecom / Single Mode (AS61337, NTP / alternatif saat kaynağı)
+104.40.149.189      Microsoft (AS8075, NTP / alternatif saat kaynağı)
+162.159.200.1       Cloudflare (AS13335, NTP / alternatif saat kaynağı)
+184.195.71.119     Amazon AWS (AS14618, EC2, Kuzey Virginia / hizmet belirsiz)
+194.27.222.5        TÜBİTAK UME (AS205782, NTP / alternatif saat kaynağı)
+194.27.156.207      ULAKNET / Celal Bayar Üniversitesi (AS8517, NTP / alternatif saat kaynağı)
+167.235.72.200      Hetzner (AS24940, Tailscale DERP, Nuremberg / alternatif aktarıcı)
+176.58.93.154       NetActuate (AS36236, Tailscale DERP, Amsterdam / alternatif aktarıcı)
+176.58.93.27        NetActuate (AS36236, Tailscale DERP, Amsterdam / alternatif aktarıcı)
+176.58.90.104       NetActuate (AS36236, Tailscale DERP, Paris / alternatif aktarıcı)
+192.73.243.229      NetActuate (AS36236, Tailscale DERP, Miami / alternatif aktarıcı)
+192.200.0.105       Amazon AWS (AS16509, Tailscale kontrol / 192.200.0.0/24 içinde)
+192.200.0.109       Amazon AWS (AS16509, Tailscale kontrol / 192.200.0.0/24 içinde)
+176.58.88.183       NetActuate (AS36236, Tailscale DERP, London / alternatif aktarıcı)
+185.40.234.113      NetActuate (AS36236, Tailscale DERP, Frankfurt / alternatif aktarıcı)
+45.159.97.61        NetActuate (AS36236, Tailscale DERP, Madrid / alternatif aktarıcı)
+172.236.162.40      Akamai / Linode (AS63949, Tailscale DERP, Mumbai / alternatif aktarıcı)
+45.159.98.145       NetActuate (AS36236, Tailscale DERP, Warsaw / alternatif aktarıcı)
+217.160.165.240     IONOS (AS8560, ipv4.connman.net / bağlantı kontrolü)
+212.227.81.55       IONOS (AS8560, ipv4.connman.net / bağlantı kontrolü)
+185.255.95.207      Zenix (AS209604, olası NTP / güncel kullanım belirsiz)
+20.101.57.9         Microsoft (AS8075, olası NTP / güncel kullanım belirsiz)
+192.36.143.130      STUPI (AS1880, NTP / alternatif saat kaynağı)
+34.194.130.32       Amazon AWS (AS14618, GoodCloud / isteğe bağlı uzaktan yönetim)
+104.26.8.248        Cloudflare (AS13335, fw.gl-inet.com / güncelleme adayı)
+1.1.1.1             Cloudflare (AS13335, DNS / alternatif çözümleyici)
+45.74.159.19        WireShield (AS216394, NTP / alternatif saat kaynağı)
+100.50.58.54        Amazon AWS (AS14618, GoodCloud / isteğe bağlı uzaktan yönetim)
+161.9.147.35        Boğaziçi Üniversitesi (AS8456, NTP / alternatif saat kaynağı)
+176.235.250.150     Superonline (AS34984, NTP / alternatif saat kaynağı)
+162.159.200.123     Cloudflare (AS13335, NTP / alternatif saat kaynağı)
+108.157.52.22       Amazon AWS (AS16509, CloudFront / hizmet belirsiz)
 
 ----------------------------------------------LG
-172.217.20.78       Google
-192.178.24.14       Google
-74.125.29.190       Google
-142.250.75.142      Google
-142.250.178.110     Google
-142.250.203.206     Google
-142.251.13.91       Google
-142.251.13.93       Google
-142.251.13.136      Google
-142.251.13.190      Google
-142.251.27.91       Google
-142.251.27.93       Google
-142.251.27.94       Google
-142.251.27.101      Google
-142.251.27.136      Google
-142.251.27.190      Google
-142.251.47.14       Google
-142.251.140.99      Google
-142.251.140.110     Google
-142.251.140.238     Google
-142.251.141.238     Google
-142.251.142.99      Google
-142.251.150.120     Google
-142.251.151.120     Google
-142.251.152.120     Google
-142.251.153.120     Google
-142.251.154.120     Google
-142.251.155.120     Google
-142.251.156.120     Google
-142.251.157.120     Google
-142.251.208.110     Google
-142.251.209.46      Google
-142.251.215.14      Google
-172.217.16.131      Google
-172.217.16.142      Google
-172.217.18.174      Google
-172.217.22.227      Google
-172.217.23.67       Google
-172.217.23.78       Google
-172.217.23.131      Google
-172.217.23.142      Google
-172.217.23.174      Google
-172.217.25.238      Google
-172.217.30.174      Google
-172.217.171.78      Google
-192.178.24.3        Google
-192.178.24.35       Google
-192.178.24.163      Google
-192.178.25.227      Google
-192.178.25.238      Google
-192.178.142.93      Google
-192.178.194.91      Google
-192.178.194.93      Google
-192.178.194.136     Google
-192.178.194.190     Google
-192.178.203.91      Google
-192.178.203.93      Google
-192.178.203.190     Google
-192.178.204.91      Google
-192.178.204.93      Google
-192.178.204.136     Google
-192.178.204.190     Google
-192.178.230.93      Google
-216.58.207.46       Google
-3.36.238.120        Amazon AWS
-3.37.235.216        Amazon AWS
-3.39.206.0          Amazon AWS
-3.248.116.184       Amazon AWS
-13.209.94.10        Amazon AWS
-15.164.27.80        Amazon AWS
-15.164.155.197      Amazon AWS
-15.165.240.41       Amazon AWS
-18.202.102.251      Amazon AWS
-18.202.140.246      Amazon AWS
-18.203.12.64        Amazon AWS
-18.203.34.117       Amazon AWS
-34.240.99.171       Amazon AWS
-34.242.123.159      Amazon AWS
-34.243.188.40       Amazon AWS
-34.246.139.102      Amazon AWS
-34.248.71.223       Amazon AWS
-34.249.206.90       Amazon AWS
-34.249.213.170      Amazon AWS
-34.250.41.236       Amazon AWS
-34.251.185.66       Amazon AWS
-34.252.210.80       Amazon AWS
-34.255.237.176      Amazon AWS
-40.180.11.155       Amazon AWS
-43.200.138.10       Amazon AWS
-43.201.3.6          Amazon AWS
-43.201.234.118      Amazon AWS
-43.202.147.251      Amazon AWS
-52.17.137.111       Amazon AWS
-52.18.203.17        Amazon AWS
-52.18.253.252       Amazon AWS
-52.19.108.164       Amazon AWS
-52.48.61.94         Amazon AWS
-52.49.154.107       Amazon AWS
-52.51.228.27        Amazon AWS
-52.208.70.16        Amazon AWS
-52.208.197.243      Amazon AWS
-52.210.127.144      Amazon AWS
-52.210.149.100      Amazon AWS
-52.214.45.181       Amazon AWS
-52.214.156.255      Amazon AWS
-54.72.239.148       Amazon AWS
-54.76.78.109        Amazon AWS
-54.76.204.230       Amazon AWS
-54.77.76.181        Amazon AWS
-54.77.242.198       Amazon AWS
-54.78.133.28        Amazon AWS
-54.116.104.42       Amazon AWS
-54.116.155.194      Amazon AWS
-54.116.195.17       Amazon AWS
-54.154.162.78       Amazon AWS
-54.154.194.83       Amazon AWS
-54.180.172.34       Amazon AWS
-54.194.217.139      Amazon AWS
-54.217.25.92        Amazon AWS
-54.217.71.70        Amazon AWS
-54.217.193.106      Amazon AWS
-54.228.91.97        Amazon AWS
-54.229.33.137       Amazon AWS
-54.229.114.175      Amazon AWS
-54.246.166.201      Amazon AWS
-54.247.147.212      Amazon AWS
-63.32.39.219        Amazon AWS
-63.34.183.118       Amazon AWS
-63.34.195.97        Amazon AWS
-63.35.91.2          Amazon AWS
-79.125.101.181      Amazon AWS
-99.80.246.34        Amazon AWS
-108.128.110.1       Amazon AWS
-108.129.55.123      Amazon AWS
-108.131.185.214     Amazon AWS
-108.132.202.205     Amazon AWS
-108.133.181.164     Amazon AWS
-108.133.194.26      Amazon AWS
-176.34.162.217      Amazon AWS
-3.248.137.140       Amazon AWS
-15.164.73.161       Amazon AWS
-34.248.72.225       Amazon AWS
-34.248.175.1        Amazon AWS
-34.252.50.231       Amazon AWS
-43.200.24.188       Amazon AWS
-54.229.231.117      Amazon AWS
-63.35.142.151       Amazon AWS
-99.81.43.89         Amazon AWS
-52.16.5.7
-15.165.199.160
-99.81.239.38
-216.58.205.238
-15.165.128.233
-192.178.203.136
-40.180.107.52
-18.203.55.32
-52.78.225.193
-209.85.200.93
-63.32.146.59
-34.252.164.232
-108.128.96.55
-192.178.183.93
-52.215.147.48
-63.33.112.209
-52.78.208.33
+172.217.20.78       Google (AS15169, www.youtube-nocookie.com da eşleşiyor / hizmet belirsiz)
+192.178.24.14       Google (AS15169, www.youtube-nocookie.com da eşleşiyor / hizmet belirsiz)
+74.125.29.190       Google (AS15169, hizmet belirsiz)
+142.250.75.142      Google (AS15169, hizmet belirsiz)
+142.250.178.110     Google (AS15169, hizmet belirsiz)
+142.250.203.206     Google (AS15169, hizmet belirsiz)
+142.251.13.91       Google (AS15169, hizmet belirsiz)
+142.251.13.93       Google (AS15169, hizmet belirsiz)
+142.251.13.136      Google (AS15169, hizmet belirsiz)
+142.251.13.190      Google (AS15169, hizmet belirsiz)
+142.251.27.91       Google (AS15169, www.youtube-nocookie.com da eşleşiyor / hizmet belirsiz)
+142.251.27.93       Google (AS15169, www.youtube-nocookie.com da eşleşiyor / hizmet belirsiz)
+142.251.27.94       Google (AS15169, hizmet belirsiz)
+142.251.27.101      Google (AS15169, hizmet belirsiz)
+142.251.27.136      Google (AS15169, www.youtube-nocookie.com da eşleşiyor / hizmet belirsiz)
+142.251.27.190      Google (AS15169, www.youtube-nocookie.com da eşleşiyor / hizmet belirsiz)
+142.251.47.14       Google (AS15169, hizmet belirsiz)
+142.251.140.99      Google (AS15169, hizmet belirsiz)
+142.251.140.110     Google (AS15169, www.youtube-nocookie.com da eşleşiyor / hizmet belirsiz)
+142.251.140.238     Google (AS15169, hizmet belirsiz)
+142.251.141.238     Google (AS15169, hizmet belirsiz)
+142.251.142.99      Google (AS15169, hizmet belirsiz)
+142.251.150.120     Google (AS15169, connectivitycheck.gstatic.com da eşleşiyor / hizmet belirsiz)
+142.251.151.120     Google (AS15169, www.gstatic.com da eşleşiyor / hizmet belirsiz)
+142.251.152.120     Google (AS15169, www.gstatic.com da eşleşiyor / hizmet belirsiz)
+142.251.153.120     Google (AS15169, www.gstatic.com da eşleşiyor / hizmet belirsiz)
+142.251.154.120     Google (AS15169, www.gstatic.com da eşleşiyor / hizmet belirsiz)
+142.251.155.120     Google (AS15169, www.gstatic.com da eşleşiyor / hizmet belirsiz)
+142.251.156.120     Google (AS15169, www.gstatic.com da eşleşiyor / hizmet belirsiz)
+142.251.157.120     Google (AS15169, www.gstatic.com da eşleşiyor / hizmet belirsiz)
+142.251.208.110     Google (AS15169, www.google-analytics.com da eşleşiyor / hizmet belirsiz)
+142.251.209.46      Google (AS15169, hizmet belirsiz)
+142.251.215.14      Google (AS15169, hizmet belirsiz)
+172.217.16.131      Google (AS15169, hizmet belirsiz)
+172.217.16.142      Google (AS15169, update.googleapis.com da eşleşiyor / hizmet belirsiz)
+172.217.18.174      Google (AS15169, hizmet belirsiz)
+172.217.22.227      Google (AS15169, hizmet belirsiz)
+172.217.23.67       Google (AS15169, hizmet belirsiz)
+172.217.23.78       Google (AS15169, www.youtube-nocookie.com da eşleşiyor / hizmet belirsiz)
+172.217.23.131      Google (AS15169, hizmet belirsiz)
+172.217.23.142      Google (AS15169, hizmet belirsiz)
+172.217.23.174      Google (AS15169, hizmet belirsiz)
+172.217.25.238      Google (AS15169, hizmet belirsiz)
+172.217.30.174      Google (AS15169, hizmet belirsiz)
+172.217.171.78      Google (AS15169, hizmet belirsiz)
+192.178.24.3        Google (AS15169, hizmet belirsiz)
+192.178.24.35       Google (AS15169, hizmet belirsiz)
+192.178.24.163      Google (AS15169, hizmet belirsiz)
+192.178.25.227      Google (AS15169, hizmet belirsiz)
+192.178.25.238      Google (AS15169, hizmet belirsiz)
+192.178.142.93      Google (AS15169, hizmet belirsiz)
+192.178.194.91      Google (AS15169, www.youtube-nocookie.com da eşleşiyor / hizmet belirsiz)
+192.178.194.93      Google (AS15169, www.youtube-nocookie.com da eşleşiyor / hizmet belirsiz)
+192.178.194.136     Google (AS15169, www.youtube-nocookie.com da eşleşiyor / hizmet belirsiz)
+192.178.194.190     Google (AS15169, www.youtube-nocookie.com da eşleşiyor / hizmet belirsiz)
+192.178.203.91      Google (AS15169, hizmet belirsiz)
+192.178.203.93      Google (AS15169, hizmet belirsiz)
+192.178.203.190     Google (AS15169, hizmet belirsiz)
+192.178.204.91      Google (AS15169, hizmet belirsiz)
+192.178.204.93      Google (AS15169, hizmet belirsiz)
+192.178.204.136     Google (AS15169, hizmet belirsiz)
+192.178.204.190     Google (AS15169, hizmet belirsiz)
+192.178.230.93      Google (AS15169, hizmet belirsiz)
+216.58.207.46       Google (AS15169, hizmet belirsiz)
+3.36.238.120        Amazon AWS (AS16509, EC2, Seul / hizmet belirsiz)
+3.37.235.216        Amazon AWS (AS16509, EC2, Seul / hizmet belirsiz)
+3.39.206.0          Amazon AWS (AS16509, EC2, Seul / hizmet belirsiz)
+3.248.116.184       Amazon AWS (AS16509, EC2, İrlanda / hizmet belirsiz)
+13.209.94.10        Amazon AWS (AS16509, EC2, Seul / hizmet belirsiz)
+15.164.27.80        Amazon AWS (AS16509, EC2, Seul / hizmet belirsiz)
+15.164.155.197      Amazon AWS (AS16509, EC2, Seul / hizmet belirsiz)
+15.165.240.41       Amazon AWS (AS16509, EC2, Seul / hizmet belirsiz)
+18.202.102.251      Amazon AWS (AS16509, EC2, İrlanda / hizmet belirsiz)
+18.202.140.246      Amazon AWS (AS16509, EC2, İrlanda / hizmet belirsiz)
+18.203.12.64        Amazon AWS (AS16509, EC2, İrlanda / hizmet belirsiz)
+18.203.34.117       Amazon AWS (AS16509, EC2, İrlanda / hizmet belirsiz)
+34.240.99.171       Amazon AWS (AS16509, EC2, İrlanda / hizmet belirsiz)
+34.242.123.159      Amazon AWS (AS16509, EC2, İrlanda / hizmet belirsiz)
+34.243.188.40       Amazon AWS (AS16509, EC2, İrlanda / hizmet belirsiz)
+34.246.139.102      Amazon AWS (AS16509, EC2, İrlanda / hizmet belirsiz)
+34.248.71.223       Amazon AWS (AS16509, EC2, İrlanda / hizmet belirsiz)
+34.249.206.90       Amazon AWS (AS16509, EC2, İrlanda / hizmet belirsiz)
+34.249.213.170      Amazon AWS (AS16509, EC2, İrlanda / hizmet belirsiz)
+34.250.41.236       Amazon AWS (AS16509, EC2, İrlanda / hizmet belirsiz)
+34.251.185.66       Amazon AWS (AS16509, EC2, İrlanda / hizmet belirsiz)
+34.252.210.80       Amazon AWS (AS16509, EC2, İrlanda / hizmet belirsiz)
+34.255.237.176      Amazon AWS (AS16509, EC2, İrlanda / hizmet belirsiz)
+40.180.11.155       Amazon AWS (AS16509, EC2, İrlanda / hizmet belirsiz)
+43.200.138.10       Amazon AWS (AS16509, EC2, Seul / hizmet belirsiz)
+43.201.3.6          Amazon AWS (AS16509, EC2, Seul / hizmet belirsiz)
+43.201.234.118      Amazon AWS (AS16509, EC2, Seul / hizmet belirsiz)
+43.202.147.251      Amazon AWS (AS16509, EC2, Seul / hizmet belirsiz)
+52.17.137.111       Amazon AWS (AS16509, EC2, İrlanda / hizmet belirsiz)
+52.18.203.17        Amazon AWS (AS16509, EC2, İrlanda / hizmet belirsiz)
+52.18.253.252       Amazon AWS (AS16509, EC2, İrlanda / hizmet belirsiz)
+52.19.108.164       Amazon AWS (AS16509, EC2, İrlanda / hizmet belirsiz)
+52.48.61.94         Amazon AWS (AS16509, EC2, İrlanda / hizmet belirsiz)
+52.49.154.107       Amazon AWS (AS16509, EC2, İrlanda / hizmet belirsiz)
+52.51.228.27        Amazon AWS (AS16509, EC2, İrlanda / hizmet belirsiz)
+52.208.70.16        Amazon AWS (AS16509, EC2, İrlanda / hizmet belirsiz)
+52.208.197.243      Amazon AWS (AS16509, EC2, İrlanda / hizmet belirsiz)
+52.210.127.144      Amazon AWS (AS16509, EC2, İrlanda / hizmet belirsiz)
+52.210.149.100      Amazon AWS (AS16509, EC2, İrlanda / hizmet belirsiz)
+52.214.45.181       Amazon AWS (AS16509, EC2, İrlanda / hizmet belirsiz)
+52.214.156.255      Amazon AWS (AS16509, EC2, İrlanda / hizmet belirsiz)
+54.72.239.148       Amazon AWS (AS16509, EC2, İrlanda / hizmet belirsiz)
+54.76.78.109        Amazon AWS (AS16509, EC2, İrlanda / hizmet belirsiz)
+54.76.204.230       Amazon AWS (AS16509, EC2, İrlanda / hizmet belirsiz)
+54.77.76.181        Amazon AWS (AS16509, EC2, İrlanda / hizmet belirsiz)
+54.77.242.198       Amazon AWS (AS16509, EC2, İrlanda / hizmet belirsiz)
+54.78.133.28        Amazon AWS (AS16509, EC2, İrlanda / hizmet belirsiz)
+54.116.104.42       Amazon AWS (AS16509, EC2, Seul / hizmet belirsiz)
+54.116.155.194      Amazon AWS (AS16509, EC2, Seul / hizmet belirsiz)
+54.116.195.17       Amazon AWS (AS16509, EC2, Seul / hizmet belirsiz)
+54.154.162.78       Amazon AWS (AS16509, EC2, İrlanda / hizmet belirsiz)
+54.154.194.83       Amazon AWS (AS16509, EC2, İrlanda / hizmet belirsiz)
+54.180.172.34       Amazon AWS (AS16509, EC2, Seul / hizmet belirsiz)
+54.194.217.139      Amazon AWS (AS16509, EC2, İrlanda / hizmet belirsiz)
+54.217.25.92        Amazon AWS (AS16509, EC2, İrlanda / hizmet belirsiz)
+54.217.71.70        Amazon AWS (AS16509, EC2, İrlanda / hizmet belirsiz)
+54.217.193.106      Amazon AWS (AS16509, EC2, İrlanda / hizmet belirsiz)
+54.228.91.97        Amazon AWS (AS16509, EC2, İrlanda / hizmet belirsiz)
+54.229.33.137       Amazon AWS (AS16509, EC2, İrlanda / hizmet belirsiz)
+54.229.114.175      Amazon AWS (AS16509, EC2, İrlanda / hizmet belirsiz)
+54.246.166.201      Amazon AWS (AS16509, EC2, İrlanda / hizmet belirsiz)
+54.247.147.212      Amazon AWS (AS16509, EC2, İrlanda / hizmet belirsiz)
+63.32.39.219        Amazon AWS (AS16509, EC2, İrlanda / hizmet belirsiz)
+63.34.183.118       Amazon AWS (AS16509, EC2, İrlanda / hizmet belirsiz)
+63.34.195.97        Amazon AWS (AS16509, EC2, İrlanda / hizmet belirsiz)
+63.35.91.2          Amazon AWS (AS16509, EC2, İrlanda / hizmet belirsiz)
+79.125.101.181      Amazon AWS (AS16509, EC2, İrlanda / hizmet belirsiz)
+99.80.246.34        Amazon AWS (AS16509, EC2, İrlanda / hizmet belirsiz)
+108.128.110.1       Amazon AWS (AS16509, EC2, İrlanda / hizmet belirsiz)
+108.129.55.123      Amazon AWS (AS16509, EC2, İrlanda / hizmet belirsiz)
+108.131.185.214     Amazon AWS (AS16509, EC2, İrlanda / hizmet belirsiz)
+108.132.202.205     Amazon AWS (AS16509, EC2, İrlanda / hizmet belirsiz)
+108.133.181.164     Amazon AWS (AS16509, EC2, İrlanda / hizmet belirsiz)
+108.133.194.26      Amazon AWS (AS16509, EC2, İrlanda / hizmet belirsiz)
+176.34.162.217      Amazon AWS (AS16509, EC2, İrlanda / hizmet belirsiz)
+3.248.137.140       Amazon AWS (AS16509, EC2, İrlanda / hizmet belirsiz)
+15.164.73.161       Amazon AWS (AS16509, EC2, Seul / hizmet belirsiz)
+34.248.72.225       Amazon AWS (AS16509, EC2, İrlanda / hizmet belirsiz)
+34.248.175.1        Amazon AWS (AS16509, EC2, İrlanda / hizmet belirsiz)
+34.252.50.231       Amazon AWS (AS16509, EC2, İrlanda / hizmet belirsiz)
+43.200.24.188       Amazon AWS (AS16509, EC2, Seul / hizmet belirsiz)
+54.229.231.117      Amazon AWS (AS16509, EC2, İrlanda / hizmet belirsiz)
+63.35.142.151       Amazon AWS (AS16509, EC2, İrlanda / hizmet belirsiz)
+99.81.43.89         Amazon AWS (AS16509, EC2, İrlanda / hizmet belirsiz)
+52.16.5.7           Amazon AWS (AS16509, EC2, İrlanda / hizmet belirsiz)
+15.165.199.160      Amazon AWS (AS16509, EC2, Seul / hizmet belirsiz)
+99.81.239.38        Amazon AWS (AS16509, EC2, İrlanda / hizmet belirsiz)
+216.58.205.238      Google (AS15169, hizmet belirsiz)
+15.165.128.233      Amazon AWS (AS16509, EC2, Seul / hizmet belirsiz)
+192.178.203.136     Google (AS15169, hizmet belirsiz)
+40.180.107.52       Amazon AWS (AS16509, EC2, İrlanda / hizmet belirsiz)
+18.203.55.32        Amazon AWS (AS16509, EC2, İrlanda / hizmet belirsiz)
+52.78.225.193       Amazon AWS (AS16509, EC2, Seul / hizmet belirsiz)
+209.85.200.93       Google (AS15169, hizmet belirsiz)
+63.32.146.59        Amazon AWS (AS16509, tr.lgtvsdp.com / bulut işlevi)
+34.252.164.232      Amazon AWS (AS16509, tr.lgtvsdp.com / bulut işlevi)
+108.128.96.55       Amazon AWS (AS16509, tr.lgtvsdp.com / bulut işlevi)
+192.178.183.93      Google (AS15169, hizmet belirsiz)
+52.215.147.48       Amazon AWS (AS16509, tr.lgtvsdp.com / bulut işlevi)
+63.33.112.209       Amazon AWS (AS16509, EC2, İrlanda / hizmet belirsiz)
+52.78.208.33        Amazon AWS (AS16509, snu.lge.com / güncelleme adayı)
 
 ----URL
 
