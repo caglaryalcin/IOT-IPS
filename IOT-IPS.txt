@@ -160,6 +160,8 @@
 52.223.17.135       Amazon AWS (AS16509, api-e.ecoflow.com, api.ecoflow.com / Global Accelerator, bulut işlevi)
 5.2.80.90           Alastyr (AS3188, NTP / alternatif saat kaynağı)
 162.159.200.1       Cloudflare (AS13335, NTP / alternatif saat kaynağı)
+178.79.155.116
+45.74.159.19
 
 ----------------------------------------------DYSON
 34.242.181.182      Amazon AWS (AS16509, EC2, İrlanda / hizmet belirsiz)
@@ -227,6 +229,9 @@
 176.235.250.150     Superonline (AS34984, NTP / alternatif saat kaynağı)
 162.159.200.123     Cloudflare (AS13335, NTP / alternatif saat kaynağı)
 108.157.52.22       Amazon AWS (AS16509, CloudFront / hizmet belirsiz)
+107.20.173.167
+8.8.8.8
+208.67.222.222
 
 ----------------------------------------------LG
 172.217.20.78       Google (AS15169, www.youtube-nocookie.com da eşleşiyor / hizmet belirsiz)
@@ -394,6 +399,7 @@
 52.215.147.48       Amazon AWS (AS16509, tr.lgtvsdp.com / bulut işlevi)
 63.33.112.209       Amazon AWS (AS16509, EC2, İrlanda / hizmet belirsiz)
 52.78.208.33        Amazon AWS (AS16509, snu.lge.com / güncelleme adayı)
+3.38.127.111
 
 ----URL
 
