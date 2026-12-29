@@ -409,6 +409,8 @@
 63.33.112.209       Amazon AWS (AS16509, EC2, İrlanda / hizmet belirsiz)
 52.78.208.33        Amazon AWS (AS16509, snu.lge.com / güncelleme adayı)
 3.38.127.111
+34.249.194.193
+52.210.16.16
 
 ----URL
 
