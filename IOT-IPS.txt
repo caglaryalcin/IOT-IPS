@@ -195,6 +195,17 @@
 35.156.42.116       Amazon AWS (AS16509, EC2, Frankfurt / hizmet belirsiz)
 52.28.144.124       Amazon AWS (AS16509, EC2, Frankfurt / hizmet belirsiz)
 52.58.249.45        Amazon AWS (AS16509, EC2, Frankfurt / hizmet belirsiz)
+52.28.114.157
+52.28.190.255
+52.57.38.165
+3.124.225.12
+3.67.242.33
+18.192.43.219
+3.64.85.28
+35.156.44.172
+3.65.95.68
+18.184.31.90
+63.176.76.114
 
 ----------------------------------------------GL.iNet
 32.195.106.249		Amazon AWS (AS14618, EC2, Kuzey Virginia / hizmet belirsiz)
